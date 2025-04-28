@@ -13,7 +13,6 @@
 - [📐 Notación Asintótica](#-notación-asintótica)
 - [🔄 Análisis de Recursividad](#-análisis-de-recursividad)
 - [🔀 Merge Sort](#-merge-sort)
-- [🧪 Ejemplos Prácticos](#-ejemplos-prácticos)
 
 ---
 
