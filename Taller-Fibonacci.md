@@ -149,4 +149,4 @@ $$
 ---
 
 ✅ Por lo tanto, la fórmula se cumple para todo $n \geq 0$ por el principio de inducción matemática.
-
+![Resolución del taller](https://github.com/emilioone05/Analisis_Algoritmos_utpl/blob/main/1.jpg)
