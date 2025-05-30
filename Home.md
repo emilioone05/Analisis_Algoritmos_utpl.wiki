@@ -9,7 +9,7 @@
 ---
 
 ## 📌 Índice
-- [Semana 1](#-semana-1)
+- [Semana 1](#semana-1)
 - [📐 Notación Asintótica](#-notación-asintótica)
 - [🔄 Análisis de Recursividad](#-análisis-de-recursividad)
 - [🔀 Merge Sort](#-merge-sort)
