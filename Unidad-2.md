@@ -9,8 +9,7 @@
 4. [Taller en Clase](#taller-en-clase)
 5. [Notación para el "Orden de"](#notación-para-el-orden-de)
 6. [Notación Asintótica Condicional](#notación-asintótica-condicional)
-7. [Práctica en Excel](#práctica-en-excel)
-8. [Resumen en Infografía](#resumen-en-infografía)
+
 
 ---
 
