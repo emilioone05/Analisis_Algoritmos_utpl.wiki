@@ -1,5 +1,4 @@
-# Unidad 2: Análisis de Algoritmos y Notación Asintótica
-
+# Unidad 2
 ---
 
 ## 📌 Índice
