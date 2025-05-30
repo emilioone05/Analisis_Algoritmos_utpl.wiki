@@ -1,1 +1,1 @@
-semana 3
+![Resolución del taller](images/1.jpg)
