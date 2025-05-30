@@ -3,7 +3,7 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/Status-Activo-brightgreen" alt="Status">
-  <img src="https://img.shields.io/badge/Última_actualización-Abril_2025-blue" alt="Actualización">
+  <img src="https://img.shields.io/badge/Última_actualización-Mayo_2025-blue" alt="Actualización">
 </div>
 
 ---
