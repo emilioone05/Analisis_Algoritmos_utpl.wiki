@@ -1,1 +1,1 @@
-![Resolución del taller](images/1.jpg)
+![Resolución del taller](https://github.com/emilioone05/Analisis_Algoritmos_utpl/blob/main/3.jpg)
