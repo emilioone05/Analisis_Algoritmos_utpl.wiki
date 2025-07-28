@@ -71,3 +71,49 @@ public class BusquedaBinariaRecursiva {
         }
     }
 }
+```
+# 📊 Cálculo de Mediana y Multiplicación de Matrices en Java
+
+## 🔍 Cálculo de la Mediana
+
+### 📚 Concepto Estadístico
+La mediana es el valor central de un conjunto de datos ordenados:
+- **Conjunto impar**: Valor central exacto
+- **Conjunto par**: Promedio de los dos valores centrales
+
+### ⚡ Implementación Java
+
+```java
+import java.util.Arrays;
+
+public class CalculadoraMediana {
+
+    public static double calcularMediana(int[] datos) {
+        // Paso 1: Ordenar el arreglo
+        Arrays.sort(datos);
+        
+        int n = datos.length;
+        
+        // Caso arreglo vacío
+        if (n == 0) throw new IllegalArgumentException("Arreglo vacío");
+        
+        // Paso 2: Determinar si es par o impar
+        if (n % 2 != 0) {
+            // Caso impar
+            return datos[n / 2];
+        } else {
+            // Caso par
+            int medio1 = datos[(n / 2) - 1];
+            int medio2 = datos[n / 2];
+            return (medio1 + medio2) / 2.0;
+        }
+    }
+
+    public static void main(String[] args) {
+        int[] datosImpares = {3, 1, 4, 2, 5};
+        int[] datosPares = {7, 3, 5, 1};
+        
+        System.out.println("Mediana (impar): " + calcularMediana(datosImpares));
+        System.out.println("Mediana (par): " + calcularMediana(datosPares));
+    }
+}
