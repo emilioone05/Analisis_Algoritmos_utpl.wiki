@@ -117,3 +117,8 @@ public class CalculadoraMediana {
         System.out.println("Mediana (par): " + calcularMediana(datosPares));
     }
 }
+
+![esc5](https://github.com/emilioone05/Analisis_Algoritmos_utpl/blob/main/9.png?raw=true)
+![esc6](https://github.com/emilioone05/Analisis_Algoritmos_utpl/blob/main/10.png?raw=true)
+![esc7](https://github.com/emilioone05/Analisis_Algoritmos_utpl/blob/main/11.png?raw=true)
+![esc8](https://github.com/emilioone05/Analisis_Algoritmos_utpl/blob/main/12.png?raw=true)
