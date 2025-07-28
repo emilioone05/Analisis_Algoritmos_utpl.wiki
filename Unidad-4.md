@@ -16,6 +16,7 @@ argmin { w(T) | T ⊆ E ∧ (V, T) es árbol }
 
 Donde w(T) = Σ w(e) para e ∈ T
 
+
 La optimalidad se garantiza mediante:
 1. Ordenamiento no-decreciente de aristas
 2. Selección segura (teorema de corte seguro)
@@ -139,3 +140,7 @@ public class KruskalOptimo {
         System.out.println("● Eficiencia teórica: O(E log V)");
     }
 }
+
+
+<img width="1913" height="1199" alt="Screenshot 2025-07-28 015655" src="https://github.com/user-attachments/assets/560ff9d3-9dab-4e24-80e5-e7e96ac3d405" />
+<img width="553" height="762" alt="Screenshot 2025-07-28 022727" src="https://github.com/user-attachments/assets/319d2429-979c-4ff1-82e8-d93cd424a738" />
