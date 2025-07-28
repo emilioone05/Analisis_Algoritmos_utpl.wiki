@@ -142,5 +142,6 @@ public class KruskalOptimo {
 }
 
 ![Esc](https://github.com/emilioone05/Analisis_Algoritmos_utpl/blob/main/5.png?raw=true)
+
 ![esc2](https://github.com/emilioone05/Analisis_Algoritmos_utpl/blob/main/6.png?raw=true)
 
