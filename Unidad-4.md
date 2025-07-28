@@ -1,4 +1,4 @@
-# Implementación Avanzada del Algoritmo de Kruskal
+# Algoritmo de Kruskal
 ## Análisis y Aplicación Práctica
 
 ▌Concepto Fundamental:
